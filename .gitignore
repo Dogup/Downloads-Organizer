@@ -1,0 +1,15 @@
+*.exe
+*.pdb
+*.zip
+*.log
+*.csv
+*.bak
+*.user
+*.suo
+.vs/
+bin/
+obj/
+pack/
+tests/*/
+tests/*.exe.config
+/DownloadsOrganizer.exe.config
